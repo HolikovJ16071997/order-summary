@@ -1,3 +1,5 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
 /* globol */
 html{
     box-sizing: border-box;
@@ -6,6 +8,7 @@ html{
 }
 *{
     margin: 0;
+    object-fit: contain;
 }
 
 *::before,
@@ -16,6 +19,7 @@ html{
 body{
     display: flex;
     flex-direction: column;
+    font-family: "Red Hat Display", sans-serif;
     height: 100%;
     padding: 0;
     margin: 0;
@@ -108,7 +112,6 @@ img{
     width: 306px;
    display: flex;
    align-items: center;
-   justify-content: space-around;
 }
 .box1 {
     border-radius:30px;
@@ -124,6 +127,7 @@ img{
     -o-border-radius:30px;
 }
 .box2 {
+margin-left: 20px;
     
 }
 .box2-titel {
@@ -135,12 +139,28 @@ img{
 
 }
 .box2-dicription { 
-   
+    margin-top: 6px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    color: #717fa6;
 }
 .box-link {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+    color: #382ae1;
+    margin-left: 94px;
+}
+.box-link:hover{
+    text-decoration: none;
 }
 .box-button {
-    margin-top: 24px;
+    margin-top: 32px;
     margin-bottom: 24px;
     outline: none;
     width: 354px;
@@ -153,7 +173,29 @@ img{
     background: #382AE1;
     color: #fff;
     box-shadow: 0px 40px 40px -20px #0D30BD27;
+    border: 0;
+}
 
+.box-button:hover{
+    background: #766cf1;
+    box-shadow: 0px 20px 20px 0px #382AE131;
+    color: #fff;
 }
 .box-order {
+    margin-top: 32px;
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #717fa6;
+    transform: 1s all;
+    -webkit-transform: 1s all;
+    -moz-transform: 1s all;
+    -ms-transform: 1s all;
+    -o-transform: 1s all;
+}
+
+.box-order:hover{
+   color: #1f2e55;
 }
